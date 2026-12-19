@@ -1,0 +1,24 @@
+# Rust / Cargo
+/target/
+/ui/target/
+/ui/dist/
+
+# Tauri generated artifacts and built sidecar binaries
+/src-tauri/gen/
+/src-tauri/binaries/
+
+# Python / Sidecar build artifacts
+__pycache__/
+*.py[cod]
+/.venv/
+/sidecar/build/
+/sidecar/dist/
+/sidecar/*.spec
+
+# Local runtime data (plaintext contacts and tasks)
+contacts.json
+task.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db

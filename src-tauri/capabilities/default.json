@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal local capability: invokes only Rust app commands and events; no direct fs/shell/http access from WebView.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
